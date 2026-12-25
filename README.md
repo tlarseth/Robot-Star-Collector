@@ -48,7 +48,11 @@ To run or modify this project locally:
 
 * [ ] Add sound effects and particle bursts upon collecting a star.
 * [ ] Add a level-complete screen when all stars are collected.
-* [ ] Add moving platforms or hazards to increase difficulty.
+* [ ] Add a timer for added difficulty
+* [ ] Add a "You Win!!!" for when all stars are collected
+* [ ] Add a game over for when you fail to collect all stars in time
+* [ ] Add a barrier around edge of ground, and a game over for when you fall off one of the platforms
+* [ ] Add an enemy that chases you like playing tag that if they touch you, it is game over
 
 ---
 
